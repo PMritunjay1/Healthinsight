@@ -1,0 +1,56 @@
+{
+  "timestamp": "2026-11-27T22:18:03",
+  "n_seeds": 5,
+  "n_samples_per_seed": 2000,
+  "baselines": {
+    "random_chance": {
+      "accuracy": 0.077,
+      "macro_f1": 0.07719072797101867,
+      "ece": 0.14472877144340582,
+      "brier": 0.09595785508335988,
+      "description": "Uniform random predictions (lower bound)"
+    },
+    "pubmedbert_cardiology_only": {
+      "accuracy": 0.9135,
+      "macro_f1": 0.9132441713323102,
+      "ece": 0.47641903079489756,
+      "brier": 0.24181083732572217,
+      "std_accuracy": 0.0,
+      "description": "Single PubMedBERT model (cardiology specialist only)"
+    },
+    "pubmedbert_pulmonology_only": {
+      "accuracy": 0.7145,
+      "macro_f1": 0.7136157970554649,
+      "ece": 0.3990239714071644,
+      "brier": 0.25789788151177734,
+      "description": "Single PubMedBERT model (pulmonology specialist only)"
+    },
+    "pubmedbert_neurology_only": {
+      "accuracy": 0.7635,
+      "macro_f1": 0.7628841330897426,
+      "ece": 0.4511042151720276,
+      "brier": 0.25443339189822245,
+      "description": "Single PubMedBERT model (neurology specialist only)"
+    },
+    "naive_ensemble_uniform": {
+      "accuracy": 0.9329000000000001,
+      "macro_f1": 0.9326395270526351,
+      "ece": 0.550219926665606,
+      "brier": 0.35235058533073754,
+      "description": "Naive ensemble: uniform average of all 3 specialists (no UQ)"
+    }
+  },
+  "proposed_method": {
+    "healthinsight_full_pipeline": {
+      "accuracy": 0.8025,
+      "routing_accuracy": 0.9884,
+      "abstention_rate": 0.0,
+      "coverage": 1.0,
+      "description": "HealthInsight: 3 PubMedBERT specialists + Beta trust + isotonic calibration + conformal abstention"
+    }
+  },
+  "improvements_over_best_single": {
+    "accuracy_delta": -0.11099999999999999,
+    "note": "Improvement of full pipeline over best single-model (cardiology)"
+  }
+}

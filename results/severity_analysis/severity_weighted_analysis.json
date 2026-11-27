@@ -1,0 +1,451 @@
+{
+  "timestamp": "2026-11-27T22:17:37",
+  "seeds": [
+    42,
+    123,
+    7,
+    2024,
+    999
+  ],
+  "severity_taxonomy": {
+    "CRITICAL": {
+      "weight": 10.0,
+      "conditions": [
+        "Myocardial Infarction",
+        "Pulmonary Embolism",
+        "Stroke",
+        "Aortic Dissection",
+        "Cardiac Arrest",
+        "Status Epilepticus",
+        "Sepsis",
+        "Respiratory Failure",
+        "Pulmonary Edema"
+      ]
+    },
+    "HIGH": {
+      "weight": 5.0,
+      "conditions": [
+        "Heart Failure",
+        "COPD",
+        "Pneumonia",
+        "Arrhythmia",
+        "Acute Kidney Injury",
+        "Liver Failure",
+        "Meningitis"
+      ]
+    },
+    "MODERATE": {
+      "weight": 2.0,
+      "conditions": [
+        "Hypertension",
+        "Diabetes",
+        "Asthma",
+        "Atrial Fibrillation",
+        "Angina",
+        "Pericarditis",
+        "Pleural Effusion"
+      ]
+    },
+    "LOW": {
+      "weight": 1.0,
+      "conditions": [
+        "Migraine",
+        "Upper Respiratory Infection",
+        "Back Pain",
+        "Anxiety",
+        "Gastritis",
+        "Benign Positional Vertigo"
+      ]
+    }
+  },
+  "per_seed_results": [
+    {
+      "swer_without_abstention": 0.32148203592814373,
+      "swer_with_abstention": 0.12724550898203593,
+      "swer_reduction_percent": 60.41909196740396,
+      "total_cases": 550,
+      "abstention_rate": 0.19272727272727272,
+      "per_tier_analysis": {
+        "CRITICAL": {
+          "errors": 16,
+          "total": 162,
+          "weight_sum": 1620.0,
+          "weighted_error": 160.0,
+          "tier_swer": 0.09876543209876543,
+          "error_rate": 0.09876543209876543
+        },
+        "HIGH": {
+          "errors": 16,
+          "total": 125,
+          "weight_sum": 625.0,
+          "weighted_error": 80.0,
+          "tier_swer": 0.128,
+          "error_rate": 0.128
+        },
+        "MODERATE": {
+          "errors": 48,
+          "total": 164,
+          "weight_sum": 328.0,
+          "weighted_error": 96.0,
+          "tier_swer": 0.2926829268292683,
+          "error_rate": 0.2926829268292683
+        },
+        "LOW": {
+          "errors": 4,
+          "total": 99,
+          "weight_sum": 99.0,
+          "weighted_error": 4.0,
+          "tier_swer": 0.04040404040404041,
+          "error_rate": 0.04040404040404041
+        }
+      },
+      "abstention_preference_ratio": {
+        "CRITICAL": {
+          "p_abstain_given_error": 0.7090909090909091,
+          "p_abstain_given_correct": 0.17757009345794392,
+          "abstention_preference_ratio": 3.993301435406699,
+          "total_errors": 55,
+          "total_correct": 107
+        },
+        "HIGH": {
+          "p_abstain_given_error": 0.5555555555555556,
+          "p_abstain_given_correct": 0.033707865168539325,
+          "abstention_preference_ratio": 16.48148148148148,
+          "total_errors": 36,
+          "total_correct": 89
+        },
+        "MODERATE": {
+          "p_abstain_given_error": 0.1724137931034483,
+          "p_abstain_given_correct": 0.02830188679245283,
+          "abstention_preference_ratio": 6.091954022988506,
+          "total_errors": 58,
+          "total_correct": 106
+        },
+        "LOW": {
+          "p_abstain_given_error": 0.6923076923076923,
+          "p_abstain_given_correct": 0.03488372093023256,
+          "abstention_preference_ratio": 19.846153846153847,
+          "total_errors": 13,
+          "total_correct": 86
+        }
+      },
+      "summary": {
+        "critical_apr": 3.993301435406699,
+        "high_apr": 16.48148148148148,
+        "swer_improved": true
+      }
+    },
+    {
+      "swer_without_abstention": 0.2839240959541711,
+      "swer_with_abstention": 0.11313999283924096,
+      "swer_reduction_percent": 60.1513240857503,
+      "total_cases": 550,
+      "abstention_rate": 0.16545454545454547,
+      "per_tier_analysis": {
+        "CRITICAL": {
+          "errors": 15,
+          "total": 173,
+          "weight_sum": 1730.0,
+          "weighted_error": 150.0,
+          "tier_swer": 0.08670520231213873,
+          "error_rate": 0.08670520231213873
+        },
+        "HIGH": {
+          "errors": 14,
+          "total": 135,
+          "weight_sum": 675.0,
+          "weighted_error": 70.0,
+          "tier_swer": 0.1037037037037037,
+          "error_rate": 0.1037037037037037
+        },
+        "MODERATE": {
+          "errors": 46,
+          "total": 146,
+          "weight_sum": 292.0,
+          "weighted_error": 92.0,
+          "tier_swer": 0.3150684931506849,
+          "error_rate": 0.3150684931506849
+        },
+        "LOW": {
+          "errors": 4,
+          "total": 96,
+          "weight_sum": 96.0,
+          "weighted_error": 4.0,
+          "tier_swer": 0.041666666666666664,
+          "error_rate": 0.041666666666666664
+        }
+      },
+      "abstention_preference_ratio": {
+        "CRITICAL": {
+          "p_abstain_given_error": 0.7058823529411765,
+          "p_abstain_given_correct": 0.12295081967213115,
+          "abstention_preference_ratio": 5.741176470588236,
+          "total_errors": 51,
+          "total_correct": 122
+        },
+        "HIGH": {
+          "p_abstain_given_error": 0.5882352941176471,
+          "p_abstain_given_correct": 0.0297029702970297,
+          "abstention_preference_ratio": 19.80392156862745,
+          "total_errors": 34,
+          "total_correct": 101
+        },
+        "MODERATE": {
+          "p_abstain_given_error": 0.09803921568627451,
+          "p_abstain_given_correct": 0.031578947368421054,
+          "abstention_preference_ratio": 3.104575163398693,
+          "total_errors": 51,
+          "total_correct": 95
+        },
+        "LOW": {
+          "p_abstain_given_error": 0.6363636363636364,
+          "p_abstain_given_correct": 0.023529411764705882,
+          "abstention_preference_ratio": 27.045454545454547,
+          "total_errors": 11,
+          "total_correct": 85
+        }
+      },
+      "summary": {
+        "critical_apr": 5.741176470588236,
+        "high_apr": 19.80392156862745,
+        "swer_improved": true
+      }
+    },
+    {
+      "swer_without_abstention": 0.2875637504903884,
+      "swer_with_abstention": 0.09768536681051393,
+      "swer_reduction_percent": 66.0300136425648,
+      "total_cases": 550,
+      "abstention_rate": 0.18181818181818182,
+      "per_tier_analysis": {
+        "CRITICAL": {
+          "errors": 10,
+          "total": 154,
+          "weight_sum": 1540.0,
+          "weighted_error": 100.0,
+          "tier_swer": 0.06493506493506493,
+          "error_rate": 0.06493506493506493
+        },
+        "HIGH": {
+          "errors": 10,
+          "total": 113,
+          "weight_sum": 565.0,
+          "weighted_error": 50.0,
+          "tier_swer": 0.08849557522123894,
+          "error_rate": 0.08849557522123894
+        },
+        "MODERATE": {
+          "errors": 46,
+          "total": 161,
+          "weight_sum": 322.0,
+          "weighted_error": 92.0,
+          "tier_swer": 0.2857142857142857,
+          "error_rate": 0.2857142857142857
+        },
+        "LOW": {
+          "errors": 7,
+          "total": 122,
+          "weight_sum": 122.0,
+          "weighted_error": 7.0,
+          "tier_swer": 0.05737704918032787,
+          "error_rate": 0.05737704918032787
+        }
+      },
+      "abstention_preference_ratio": {
+        "CRITICAL": {
+          "p_abstain_given_error": 0.7727272727272727,
+          "p_abstain_given_correct": 0.15454545454545454,
+          "abstention_preference_ratio": 5.0,
+          "total_errors": 44,
+          "total_correct": 110
+        },
+        "HIGH": {
+          "p_abstain_given_error": 0.696969696969697,
+          "p_abstain_given_correct": 0.05,
+          "abstention_preference_ratio": 13.93939393939394,
+          "total_errors": 33,
+          "total_correct": 80
+        },
+        "MODERATE": {
+          "p_abstain_given_error": 0.16363636363636364,
+          "p_abstain_given_correct": 0.018867924528301886,
+          "abstention_preference_ratio": 8.672727272727274,
+          "total_errors": 55,
+          "total_correct": 106
+        },
+        "LOW": {
+          "p_abstain_given_error": 0.6111111111111112,
+          "p_abstain_given_correct": 0.0,
+          "abstention_preference_ratio": Infinity,
+          "total_errors": 18,
+          "total_correct": 104
+        }
+      },
+      "summary": {
+        "critical_apr": 5.0,
+        "high_apr": 13.93939393939394,
+        "swer_improved": true
+      }
+    },
+    {
+      "swer_without_abstention": 0.3027859237536657,
+      "swer_with_abstention": 0.14442815249266863,
+      "swer_reduction_percent": 52.300242130750604,
+      "total_cases": 550,
+      "abstention_rate": 0.15636363636363637,
+      "per_tier_analysis": {
+        "CRITICAL": {
+          "errors": 22,
+          "total": 171,
+          "weight_sum": 1710.0,
+          "weighted_error": 220.0,
+          "tier_swer": 0.1286549707602339,
+          "error_rate": 0.1286549707602339
+        },
+        "HIGH": {
+          "errors": 14,
+          "total": 121,
+          "weight_sum": 605.0,
+          "weighted_error": 70.0,
+          "tier_swer": 0.11570247933884298,
+          "error_rate": 0.11570247933884298
+        },
+        "MODERATE": {
+          "errors": 47,
+          "total": 155,
+          "weight_sum": 310.0,
+          "weighted_error": 94.0,
+          "tier_swer": 0.3032258064516129,
+          "error_rate": 0.3032258064516129
+        },
+        "LOW": {
+          "errors": 10,
+          "total": 103,
+          "weight_sum": 103.0,
+          "weighted_error": 10.0,
+          "tier_swer": 0.0970873786407767,
+          "error_rate": 0.0970873786407767
+        }
+      },
+      "abstention_preference_ratio": {
+        "CRITICAL": {
+          "p_abstain_given_error": 0.6071428571428571,
+          "p_abstain_given_correct": 0.09565217391304348,
+          "abstention_preference_ratio": 6.3474025974025965,
+          "total_errors": 56,
+          "total_correct": 115
+        },
+        "HIGH": {
+          "p_abstain_given_error": 0.48148148148148145,
+          "p_abstain_given_correct": 0.0851063829787234,
+          "abstention_preference_ratio": 5.657407407407407,
+          "total_errors": 27,
+          "total_correct": 94
+        },
+        "MODERATE": {
+          "p_abstain_given_error": 0.16071428571428573,
+          "p_abstain_given_correct": 0.010101010101010102,
+          "abstention_preference_ratio": 15.910714285714285,
+          "total_errors": 56,
+          "total_correct": 99
+        },
+        "LOW": {
+          "p_abstain_given_error": 0.47368421052631576,
+          "p_abstain_given_correct": 0.011904761904761904,
+          "abstention_preference_ratio": 39.78947368421053,
+          "total_errors": 19,
+          "total_correct": 84
+        }
+      },
+      "summary": {
+        "critical_apr": 6.3474025974025965,
+        "high_apr": 5.657407407407407,
+        "swer_improved": true
+      }
+    },
+    {
+      "swer_without_abstention": 0.3094202898550725,
+      "swer_with_abstention": 0.14963768115942028,
+      "swer_reduction_percent": 51.63934426229508,
+      "total_cases": 550,
+      "abstention_rate": 0.18,
+      "per_tier_analysis": {
+        "CRITICAL": {
+          "errors": 25,
+          "total": 170,
+          "weight_sum": 1700.0,
+          "weighted_error": 250.0,
+          "tier_swer": 0.14705882352941177,
+          "error_rate": 0.14705882352941177
+        },
+        "HIGH": {
+          "errors": 13,
+          "total": 128,
+          "weight_sum": 640.0,
+          "weighted_error": 65.0,
+          "tier_swer": 0.1015625,
+          "error_rate": 0.1015625
+        },
+        "MODERATE": {
+          "errors": 46,
+          "total": 168,
+          "weight_sum": 336.0,
+          "weighted_error": 92.0,
+          "tier_swer": 0.27380952380952384,
+          "error_rate": 0.27380952380952384
+        },
+        "LOW": {
+          "errors": 6,
+          "total": 84,
+          "weight_sum": 84.0,
+          "weighted_error": 6.0,
+          "tier_swer": 0.07142857142857142,
+          "error_rate": 0.07142857142857142
+        }
+      },
+      "abstention_preference_ratio": {
+        "CRITICAL": {
+          "p_abstain_given_error": 0.5689655172413793,
+          "p_abstain_given_correct": 0.15178571428571427,
+          "abstention_preference_ratio": 3.748478701825558,
+          "total_errors": 58,
+          "total_correct": 112
+        },
+        "HIGH": {
+          "p_abstain_given_error": 0.5517241379310345,
+          "p_abstain_given_correct": 0.08080808080808081,
+          "abstention_preference_ratio": 6.827586206896551,
+          "total_errors": 29,
+          "total_correct": 99
+        },
+        "MODERATE": {
+          "p_abstain_given_error": 0.20689655172413793,
+          "p_abstain_given_correct": 0.02727272727272727,
+          "abstention_preference_ratio": 7.586206896551724,
+          "total_errors": 58,
+          "total_correct": 110
+        },
+        "LOW": {
+          "p_abstain_given_error": 0.5384615384615384,
+          "p_abstain_given_correct": 0.04225352112676056,
+          "abstention_preference_ratio": 12.743589743589743,
+          "total_errors": 13,
+          "total_correct": 71
+        }
+      },
+      "summary": {
+        "critical_apr": 3.748478701825558,
+        "high_apr": 6.827586206896551,
+        "swer_improved": true
+      }
+    }
+  ],
+  "aggregated": {
+    "mean_swer_without_abstention": 0.3010352191962883,
+    "mean_swer_with_abstention": 0.12642734045677595,
+    "std_swer_with_abstention": 0.019318763961556785,
+    "mean_swer_reduction_percent": 58.10800321775296,
+    "mean_critical_apr": 4.966071841044618,
+    "interpretation": "Conformal abstention reduces SWER by 58.1%, with APR=4.97x for critical conditions (APR>1 means abstention preferentially catches critical errors)"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-11-27T22:51:33",
+  "T_passes": 5,
+  "seed": 42,
+  "specialists": {
+    "cardiology": {
+      "n_samples": 50,
+      "T_passes": 5,
+      "mean_u_cons": 0.0,
+      "std_u_cons": 0.0,
+      "mean_u_ep": 0.001754741668701172,
+      "uncertainty_auroc": 0.5,
+      "method": "pytorch_mc_dropout"
+    },
+    "pulmonology": {
+      "n_samples": 50,
+      "T_passes": 5,
+      "mean_u_cons": 0.0,
+      "std_u_cons": 0.0,
+      "mean_u_ep": 0.0018703866004943848,
+      "uncertainty_auroc": 0.5,
+      "method": "pytorch_mc_dropout"
+    },
+    "neurology": {
+      "n_samples": 50,
+      "T_passes": 5,
+      "mean_u_cons": 0.0,
+      "std_u_cons": 0.0,
+      "mean_u_ep": 0.0018392157554626464,
+      "uncertainty_auroc": 0.5,
+      "method": "pytorch_mc_dropout"
+    }
+  }
+}

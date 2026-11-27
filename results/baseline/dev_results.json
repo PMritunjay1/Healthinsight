@@ -1,0 +1,222 @@
+[
+    {
+        "case_id": "DEV-01",
+        "expected": "Myocardial Infarction",
+        "predicted": "Acute Myocardial Infarction",
+        "fusion_diagnosis": "Acute Myocardial Infarction",
+        "is_exact_match": false,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "semantic",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.9,
+        "agreement_score": 0.5,
+        "conflict_penalty": 0.5,
+        "api_call_count": 4,
+        "latency": {
+            "intent_ms": 2198.719024658203,
+            "diagnosis_ms": 1569.8437690734863,
+            "treatment_ms": 2700.587511062622,
+            "risk_ms": 2216.24493598938,
+            "total_ms": 4904.661417007446
+        }
+    },
+    {
+        "case_id": "DEV-02",
+        "expected": "Migraine",
+        "predicted": "Migraine",
+        "fusion_diagnosis": "Migraine",
+        "is_exact_match": true,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "correct",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.9,
+        "agreement_score": 0.3333333333333333,
+        "conflict_penalty": 0.6666666666666667,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1435.9049797058105,
+            "diagnosis_ms": 1596.0984230041504,
+            "treatment_ms": 0,
+            "risk_ms": 1915.372610092163,
+            "total_ms": 3356.541872024536
+        }
+    },
+    {
+        "case_id": "DEV-03",
+        "expected": "Asthma",
+        "predicted": "Asthma exacerbation",
+        "fusion_diagnosis": "Asthma exacerbation",
+        "is_exact_match": false,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "semantic",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.85,
+        "agreement_score": 1.0,
+        "conflict_penalty": 0.0,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1054.3491840362549,
+            "diagnosis_ms": 1832.3092460632324,
+            "treatment_ms": 0,
+            "risk_ms": 1913.3408069610596,
+            "total_ms": 2973.7346172332764
+        }
+    },
+    {
+        "case_id": "DEV-04",
+        "expected": "Appendicitis",
+        "predicted": "Appendicitis",
+        "fusion_diagnosis": "Appendicitis",
+        "is_exact_match": true,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "correct",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.6,
+        "agreement_score": 0.6666666666666666,
+        "conflict_penalty": 0.33333333333333337,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1177.870273590088,
+            "diagnosis_ms": 1439.0952587127686,
+            "treatment_ms": 0,
+            "risk_ms": 2391.317367553711,
+            "total_ms": 3576.314926147461
+        }
+    },
+    {
+        "case_id": "DEV-05",
+        "expected": "Alzheimer",
+        "predicted": "Alzheimer's Disease",
+        "fusion_diagnosis": "Alzheimer's Disease",
+        "is_exact_match": false,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "semantic",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.9,
+        "agreement_score": 0.3333333333333333,
+        "conflict_penalty": 0.6666666666666667,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1126.5976428985596,
+            "diagnosis_ms": 1301.9189834594727,
+            "treatment_ms": 0,
+            "risk_ms": 2225.7184982299805,
+            "total_ms": 3357.6765060424805
+        }
+    },
+    {
+        "case_id": "DEV-06",
+        "expected": "Pneumonia",
+        "predicted": "Pneumonia",
+        "fusion_diagnosis": "Pneumonia",
+        "is_exact_match": true,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "correct",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.6,
+        "agreement_score": 0.6666666666666666,
+        "conflict_penalty": 0.33333333333333337,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1167.3126220703125,
+            "diagnosis_ms": 1605.499267578125,
+            "treatment_ms": 0,
+            "risk_ms": 2343.8217639923096,
+            "total_ms": 3527.4360179901123
+        }
+    },
+    {
+        "case_id": "DEV-07",
+        "expected": "Rheumatoid Arthritis",
+        "predicted": "Rheumatoid Arthritis",
+        "fusion_diagnosis": "Rheumatoid Arthritis",
+        "is_exact_match": true,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "correct",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.6,
+        "agreement_score": 0.3333333333333333,
+        "conflict_penalty": 0.6666666666666667,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1279.6180248260498,
+            "diagnosis_ms": 1412.2872352600098,
+            "treatment_ms": 0,
+            "risk_ms": 2090.5940532684326,
+            "total_ms": 3391.7174339294434
+        }
+    },
+    {
+        "case_id": "DEV-08",
+        "expected": "Hyperthyroidism",
+        "predicted": "Hyperthyroidism",
+        "fusion_diagnosis": "Hyperthyroidism",
+        "is_exact_match": true,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "correct",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.6,
+        "agreement_score": 0.3333333333333333,
+        "conflict_penalty": 0.6666666666666667,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1107.9084873199463,
+            "diagnosis_ms": 1392.9073810577393,
+            "treatment_ms": 0,
+            "risk_ms": 2166.6126251220703,
+            "total_ms": 3284.2350006103516
+        }
+    },
+    {
+        "case_id": "DEV-09",
+        "expected": "Anemia",
+        "predicted": "Iron Deficiency Anemia",
+        "fusion_diagnosis": "Iron Deficiency Anemia",
+        "is_exact_match": false,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "semantic",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.6,
+        "agreement_score": 0.6666666666666666,
+        "conflict_penalty": 0.33333333333333337,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1674.0658283233643,
+            "diagnosis_ms": 1369.7071075439453,
+            "treatment_ms": 0,
+            "risk_ms": 1913.9115810394287,
+            "total_ms": 4467.445373535156
+        }
+    },
+    {
+        "case_id": "DEV-10",
+        "expected": "Diabetic Retinopathy",
+        "predicted": "Diabetic Retinopathy",
+        "fusion_diagnosis": "Diabetic Retinopathy",
+        "is_exact_match": true,
+        "is_semantic_match": true,
+        "is_accurate": true,
+        "error_type": "correct",
+        "confidence_diagnosis": 0.85,
+        "confidence_fusion": 0.85,
+        "agreement_score": 1.0,
+        "conflict_penalty": 0.0,
+        "api_call_count": 3,
+        "latency": {
+            "intent_ms": 1761.275053024292,
+            "diagnosis_ms": 1315.209150314331,
+            "treatment_ms": 0,
+            "risk_ms": 2316.5416717529297,
+            "total_ms": 4084.648370742798
+        }
+    }
+]

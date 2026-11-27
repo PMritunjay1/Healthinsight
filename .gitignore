@@ -55,6 +55,20 @@ results/healthinsight_uq_full_cohort_20261018_173000/*
 !results/healthinsight_uq_full_cohort_20261018_173000/FROZEN_INTEGRITY_MANIFEST.json
 !results/healthinsight_results_addendum_20261019_221000/
 !results/healthinsight_results_addendum_20261019_221000/*.csv
+!results/mc_dropout/
+!results/mc_dropout/*.json
+!results/conformal_coverage/
+!results/conformal_coverage/*.json
+!results/beta_trust_validation/
+!results/beta_trust_validation/*.json
+!results/multi_seed/
+!results/multi_seed/*.json
+!results/severity_analysis/
+!results/severity_analysis/*.json
+!results/baseline/
+!results/baseline/*.json
+!results/data_leakage_audit/
+!results/data_leakage_audit/*.json
 
 # Environments
 .env
