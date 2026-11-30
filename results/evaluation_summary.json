@@ -21,5 +21,11 @@
       "accuracy": 0.7635,
       "abstention_rate": 0.0
     }
+  },
+  "overall_accuracy": 0.8025,
+  "specialist_accuracy": {
+    "Cardiology": 0.9132,
+    "Pulmonology": 0.7141,
+    "Neurology": 0.7635
   }
 }
